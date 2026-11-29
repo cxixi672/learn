@@ -61,11 +61,21 @@
 - 长连接与连接池(http.Transport/database/sql)（backend-20261128-08）
 - Redis 主从复制与哨兵故障转移（backend-20261128-09）
 - Go 泛型实现(GC Shape Stenciling)（backend-20261128-10）
+- 操作系统 进程间通信(管道/共享内存/信号/域套接字)（backend-20261129-01）
+- MySQL 主键设计：自增、UUID、雪花 ID 与页分裂（backend-20261129-02）
+- Go select 语义与实现、1.23 定时器变化（backend-20261129-03）
+- Spring AOP 代理机制(JDK/CGLIB)与自调用失效（backend-20261129-04）
+- Redis 事务、Lua 脚本与 Pipeline（backend-20261129-05）
+- 网络 四层/七层负载均衡与 LVS NAT/DR/TUN（backend-20261129-06）
+- Redis 单线程模型与多线程 IO(6.0/8.0)（backend-20261129-07）
+- MySQL 优化器索引选择、统计信息与直方图（backend-20261129-08）
+- Java 虚拟线程原理与 pinning(JDK21/24)（backend-20261129-09）
+- Go 内存分配器(mcache/mcentral/mheap)（backend-20261129-10）
 
 ## 未覆盖
-- Go：pprof 性能分析、select 与定时器实现、内存分配器
-- Java：JVM 即时编译与逃逸优化、虚拟线程、Spring AOP 代理机制
-- MySQL：分库分表、优化器索引选择、自增 ID 与主键设计
-- Redis：事务与 Lua 脚本、Pipeline、单线程模型与多线程 IO
-- 网络：CDN 回源与调度、负载均衡（四层/七层）、WebSocket
-- 操作系统：经典调度算法、页面置换、进程间通信
+- Go：pprof 性能分析、sync.Map、GC 调优(GOGC/GOMEMLIMIT)
+- Java：JVM 即时编译与逃逸优化、CompletableFuture
+- MySQL：分库分表、深分页优化、Join 算法
+- Redis：Stream 消息队列、BitMap/HyperLogLog/布隆过滤器
+- 网络：CDN 回源与调度、WebSocket
+- 操作系统：经典调度算法、页面置换

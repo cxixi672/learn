@@ -62,3 +62,13 @@
 2026-11-28 | 后端 | 长连接与连接池(http.Transport/database/sql) | backend-20261128-08
 2026-11-28 | 后端 | Redis 主从复制与哨兵故障转移 | backend-20261128-09
 2026-11-28 | 后端 | Go 泛型实现(GC Shape Stenciling) | backend-20261128-10
+2026-11-29 | 后端 | 操作系统 进程间通信方式对比 | backend-20261129-01
+2026-11-29 | 后端 | MySQL 主键设计(自增/UUID/雪花) | backend-20261129-02
+2026-11-29 | 后端 | Go select 语义实现与 Timer 1.23 变化 | backend-20261129-03
+2026-11-29 | 后端 | Spring AOP 代理机制(JDK/CGLIB)与自调用 | backend-20261129-04
+2026-11-29 | 后端 | Redis 事务、Lua 脚本与 Pipeline | backend-20261129-05
+2026-11-29 | 后端 | 网络 四层/七层负载均衡与 LVS 模式 | backend-20261129-06
+2026-11-29 | 后端 | Redis 单线程模型与 IO 多线程 | backend-20261129-07
+2026-11-29 | 后端 | MySQL 优化器选错索引与统计信息 | backend-20261129-08
+2026-11-29 | 后端 | Java 虚拟线程原理与 pinning | backend-20261129-09
+2026-11-29 | 后端 | Go 内存分配器 mcache/mcentral/mheap | backend-20261129-10
