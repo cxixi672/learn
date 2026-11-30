@@ -71,11 +71,21 @@
 - MySQL 优化器索引选择、统计信息与直方图（backend-20261129-08）
 - Java 虚拟线程原理与 pinning(JDK21/24)（backend-20261129-09）
 - Go 内存分配器(mcache/mcentral/mheap)（backend-20261129-10）
+- 网络 WebSocket 握手、帧格式与心跳（backend-20261130-01）
+- 操作系统 页面置换算法与 Linux 页面回收（backend-20261130-02）
+- MySQL 深分页优化(延迟关联/游标分页)（backend-20261130-03）
+- Redis BitMap/HyperLogLog/布隆过滤器（backend-20261130-04）
+- Java CompletableFuture 线程池、异常与超时（backend-20261130-05）
+- MySQL Join 算法(NLJ/BKA/Hash Join)（backend-20261130-06）
+- Go sync.Map 实现(含1.24 HashTrieMap)（backend-20261130-07）
+- Redis Stream 消费组与可靠投递（backend-20261130-08）
+- Go GC 调优 GOGC/GOMEMLIMIT（backend-20261130-09）
+- Java JIT 分层编译与逃逸分析（backend-20261130-10）
 
 ## 未覆盖
-- Go：pprof 性能分析、sync.Map、GC 调优(GOGC/GOMEMLIMIT)
-- Java：JVM 即时编译与逃逸优化、CompletableFuture
-- MySQL：分库分表、深分页优化、Join 算法
-- Redis：Stream 消息队列、BitMap/HyperLogLog/布隆过滤器
-- 网络：CDN 回源与调度、WebSocket
-- 操作系统：经典调度算法、页面置换
+- Go：pprof 与 trace 性能分析、unsafe 与字符串/切片零拷贝转换
+- Java：Netty 线程模型、SPI 机制
+- MySQL：分库分表、行锁/意向锁/插入意向锁体系
+- Redis：客户端缓存(Tracking)、延迟问题排查
+- 网络：CDN 回源与调度、Nagle 与延迟确认/TCP 粘包
+- 操作系统：经典 CPU 调度算法与 Linux CFS/EEVDF、文件系统与 inode

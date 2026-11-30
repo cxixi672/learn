@@ -72,3 +72,13 @@
 2026-11-29 | 后端 | MySQL 优化器选错索引与统计信息 | backend-20261129-08
 2026-11-29 | 后端 | Java 虚拟线程原理与 pinning | backend-20261129-09
 2026-11-29 | 后端 | Go 内存分配器 mcache/mcentral/mheap | backend-20261129-10
+2026-11-30 | 后端 | 网络 WebSocket 握手、帧格式与心跳 | backend-20261130-01
+2026-11-30 | 后端 | 操作系统 页面置换算法与 Linux 页面回收 | backend-20261130-02
+2026-11-30 | 后端 | MySQL 深分页优化(延迟关联/游标分页) | backend-20261130-03
+2026-11-30 | 后端 | Redis BitMap/HyperLogLog/布隆过滤器 | backend-20261130-04
+2026-11-30 | 后端 | Java CompletableFuture 线程池、异常与超时 | backend-20261130-05
+2026-11-30 | 后端 | MySQL Join 算法(NLJ/BKA/Hash Join) | backend-20261130-06
+2026-11-30 | 后端 | Go sync.Map 实现(含1.24 HashTrieMap) | backend-20261130-07
+2026-11-30 | 后端 | Redis Stream 消费组与可靠投递 | backend-20261130-08
+2026-11-30 | 后端 | Go GC 调优 GOGC/GOMEMLIMIT | backend-20261130-09
+2026-11-30 | 后端 | Java JIT 分层编译与逃逸分析 | backend-20261130-10
