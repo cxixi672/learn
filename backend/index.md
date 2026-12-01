@@ -82,3 +82,13 @@
 2026-11-30 | 后端 | Redis Stream 消费组与可靠投递 | backend-20261130-08
 2026-11-30 | 后端 | Go GC 调优 GOGC/GOMEMLIMIT | backend-20261130-09
 2026-11-30 | 后端 | Java JIT 分层编译与逃逸分析 | backend-20261130-10
+2026-12-01 | 后端 | 操作系统 inode、硬链接/软链接与删除后空间释放 | backend-20261201-01
+2026-12-01 | 后端 | 网络 TCP 粘包拆包与 Nagle/延迟确认 | backend-20261201-02
+2026-12-01 | 后端 | Java SPI 机制与 ServiceLoader | backend-20261201-03
+2026-12-01 | 后端 | Go unsafe 字符串/切片零拷贝转换 | backend-20261201-04
+2026-12-01 | 后端 | Go pprof 与 trace 性能分析 | backend-20261201-05
+2026-12-01 | 后端 | MySQL 意向锁与插入意向锁兼容性 | backend-20261201-06
+2026-12-01 | 后端 | Redis 延迟问题排查 | backend-20261201-07
+2026-12-01 | 后端 | MySQL 分库分表与分片键设计 | backend-20261201-08
+2026-12-01 | 后端 | Java Netty Reactor 线程模型 | backend-20261201-09
+2026-12-01 | 后端 | 操作系统 CPU 调度算法与 CFS/EEVDF | backend-20261201-10

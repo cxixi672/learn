@@ -81,11 +81,21 @@
 - Redis Stream 消费组与可靠投递（backend-20261130-08）
 - Go GC 调优 GOGC/GOMEMLIMIT（backend-20261130-09）
 - Java JIT 分层编译与逃逸分析（backend-20261130-10）
+- 操作系统：文件系统与 inode、硬链接/软链接（backend-20261201-01）
+- 网络：TCP 粘包拆包、Nagle 与延迟确认（backend-20261201-02）
+- Java：SPI 机制与 ServiceLoader（backend-20261201-03）
+- Go：unsafe 与字符串/切片零拷贝转换（backend-20261201-04）
+- Go：pprof 与 trace 性能分析（backend-20261201-05）
+- MySQL：意向锁/记录锁/插入意向锁兼容体系（backend-20261201-06）
+- Redis：延迟问题排查（backend-20261201-07）
+- MySQL：分库分表、分片键与扩容迁移（backend-20261201-08）
+- Java：Netty 线程模型（backend-20261201-09）
+- 操作系统：CPU 调度算法与 Linux CFS/EEVDF（backend-20261201-10）
 
 ## 未覆盖
-- Go：pprof 与 trace 性能分析、unsafe 与字符串/切片零拷贝转换
-- Java：Netty 线程模型、SPI 机制
-- MySQL：分库分表、行锁/意向锁/插入意向锁体系
-- Redis：客户端缓存(Tracking)、延迟问题排查
-- 网络：CDN 回源与调度、Nagle 与延迟确认/TCP 粘包
-- 操作系统：经典 CPU 调度算法与 Linux CFS/EEVDF、文件系统与 inode
+- Go：错误处理(errors.Is/As 与包装)、range-over-func 迭代器
+- Java：Netty 内存管理(ByteBuf 引用计数与池化)
+- MySQL：分区表、Change Buffer 与自适应哈希索引
+- Redis：客户端缓存(Tracking)
+- 网络：CDN 回源与调度
+- 操作系统：自旋锁/futex、cgroup 与 namespace
