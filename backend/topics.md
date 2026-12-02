@@ -91,11 +91,21 @@
 - MySQL：分库分表、分片键与扩容迁移（backend-20261201-08）
 - Java：Netty 线程模型（backend-20261201-09）
 - 操作系统：CPU 调度算法与 Linux CFS/EEVDF（backend-20261201-10）
+- Java String 常量池与 intern（JDK6 vs JDK7+）（backend-20261202-01）
+- Go 错误链 errors.Is/As/Join 与 %w（backend-20261202-02）
+- Go 1.23 range-over-func 迭代器与 iter 包（backend-20261202-03）
+- 网络 CDN 调度与回源机制（backend-20261202-04）
+- MySQL 分区表类型、限制与分区裁剪（backend-20261202-05）
+- 操作系统 自旋锁、互斥锁与 futex（backend-20261202-06）
+- Redis 客户端缓存 CLIENT TRACKING（backend-20261202-07）
+- MySQL Change Buffer 与自适应哈希索引（backend-20261202-08）
+- 操作系统 容器 namespace/cgroup 与 CPU throttling（backend-20261202-09）
+- Java Netty ByteBuf 池化与引用计数（backend-20261202-10）
 
 ## 未覆盖
-- Go：错误处理(errors.Is/As 与包装)、range-over-func 迭代器
-- Java：Netty 内存管理(ByteBuf 引用计数与池化)
-- MySQL：分区表、Change Buffer 与自适应哈希索引
-- Redis：客户端缓存(Tracking)
-- 网络：CDN 回源与调度
-- 操作系统：自旋锁/futex、cgroup 与 namespace
+- Go：context/errgroup 并发编排、Go 模块与版本管理
+- Java：Spring Boot 自动配置、JVM 参数与 GC 日志分析
+- MySQL：binlog 格式与 GTID、日志与备份恢复
+- Redis：Pub/Sub 与 Sentinel 对比、Redis 7 Functions
+- 网络：IPv6、QUIC 连接迁移、ARP/ICMP
+- 操作系统：内存映射与 NUMA、eBPF 基础

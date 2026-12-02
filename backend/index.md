@@ -92,3 +92,13 @@
 2026-12-01 | 后端 | MySQL 分库分表与分片键设计 | backend-20261201-08
 2026-12-01 | 后端 | Java Netty Reactor 线程模型 | backend-20261201-09
 2026-12-01 | 后端 | 操作系统 CPU 调度算法与 CFS/EEVDF | backend-20261201-10
+2026-12-02 | 后端 | Java String 常量池与 intern（JDK6 vs JDK7+） | backend-20261202-01
+2026-12-02 | 后端 | Go 错误链 errors.Is/As/Join 与 %w | backend-20261202-02
+2026-12-02 | 后端 | Go 1.23 range-over-func 迭代器与 iter 包 | backend-20261202-03
+2026-12-02 | 后端 | 网络 CDN 调度与回源机制 | backend-20261202-04
+2026-12-02 | 后端 | MySQL 分区表类型、限制与分区裁剪 | backend-20261202-05
+2026-12-02 | 后端 | 操作系统 自旋锁、互斥锁与 futex | backend-20261202-06
+2026-12-02 | 后端 | Redis 客户端缓存 CLIENT TRACKING | backend-20261202-07
+2026-12-02 | 后端 | MySQL Change Buffer 与自适应哈希索引 | backend-20261202-08
+2026-12-02 | 后端 | 操作系统 容器 namespace/cgroup 与 CPU throttling | backend-20261202-09
+2026-12-02 | 后端 | Java Netty ByteBuf 池化与引用计数 | backend-20261202-10
